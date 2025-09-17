@@ -1,0 +1,86 @@
+<?php
+
+    include "Conexion.php";
+
+    //          herredamos de la clase es conexion
+    class Crud extends Conexion{
+        public function store($datos){
+            
+            // parent --> para que ese metodo venga con herrencia
+            $conn = parent::conectar();
+            $sql = "INSERT INTO t_contactos (paterno,materno,nombre,telefono,correo,descripcion)
+                    VALUES('". $datos["paterno"] ."' , 
+                            '".$datos["materno"]."' , 
+                            '". $datos["nombre"] ."' , 
+                            '". $datos["telefono"] ."' , 
+                            '". $datos["correo"]."' , 
+                            '". $datos["descripcion"]."')";
+                    // retornara booleano
+            $exec = mysqli_query($conn, $sql);
+            return $exec;
+        }
+
+        public function show_all(){
+            $conn = parent::conectar();
+            $sql = "SELECT * FROM t_contactos";
+            $exec = mysqli_query($conn, $sql);
+            $datos = array();
+            while($row=mysqli_fetch_assoc($exec)){
+                $datos[]=$row;
+            }
+            return $datos;
+        }
+
+        public function destroy($id){
+            $conn = parent::conectar();
+            $sql = "DELETE FROM t_contactos WHERE id = '$id'";
+            $exec = mysqli_query($conn, $sql);
+            return $exec;
+        }
+
+        public function show($id){
+            $conn = parent::conectar();
+            $sql = "SELECT * FROM t_contactos WHERE id='$id'";
+            $exec = mysqli_query($conn, $sql);
+            // combierte en un arreglo el resultado de una queri
+            //$contactos = mysqli_fetch_array($exec);
+            $contacto = mysqli_fetch_assoc($exec);
+            return $contacto;
+        }
+
+        public function update($id,$datos){
+            
+            $conn = parent::conectar();
+            $paterno = $datos["paterno"];
+            $materno = $datos["materno"];
+            $nombre = $datos["nombre"];
+            $telefono = $datos["telefono"];
+            $correo = $datos["correo"];
+            $descripcion = $datos["descripcion"];
+
+            $sql = "UPDATE t_contactos SET paterno = '$paterno',   
+                                materno = '$materno',nombre = '$nombre',
+                                telefono = '$telefono',correo = '$correo',
+                                descripcion = '$descripcion' WHERE id='$id'";
+            $exec = mysqli_query($conn,$sql);
+            //$id_contacto =mysqli_insert_id($conn);
+
+            return $exec;
+            
+        }
+
+        public function store_path($id_contacto, $nombre, $ruta){
+            $conn = parent::conectar();
+            $sql =  "INSERT INTO t_fotos (id_contacto, nombre, ruta) VALUES('$id_contacto','$nombre','$ruta')";
+            $exec = mysqli_query($conn, $sql);
+            return $exec;
+        }
+
+
+        
+
+
+    }
+
+
+?>
