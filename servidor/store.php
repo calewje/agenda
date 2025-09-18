@@ -30,6 +30,8 @@
         "destino"=> "../public/upload/" . $_FILES["foto"]["name"],
     ];
 
+    $id_contacto = $crud->store(datos: $datos);
+
 
     if ($id_contacto > 0) {
 

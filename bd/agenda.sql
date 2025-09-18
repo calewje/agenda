@@ -13,7 +13,6 @@ CREATE Table t_fotos(
     id_contacto VARCHAR(20) NOT NULL,
     nombre VARCHAR(20) NOT NULL,
     email VARCHAR(20) NOT NULL,
-    ruta VARCHAR(50),
-    Foreign Key (id_contacto) REFERENCES t_contactos(id)
+    ruta TEXT
 );
 

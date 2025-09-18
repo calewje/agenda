@@ -48,11 +48,11 @@
                             <label for="" class="form-label"> Agenda una foto</label>
                             <div class="card justify-content-center"
                                 style="width: 25rem; background-color: rgba(255, 255, 255, 0.5);">
-                                <img src="..." class="card-img-top" alt="..." height="95" width="125px">
+                                <!-- <img src="..." class="card-img-top" alt="..." height="95" width="125px"> -->
                                 <div class="card-body row justify-content-center">
 
 
-                                    <input type="file" name="foto" id="foto" height="95" width="125px">
+                                    <input type="file" name="foto" id="foto" >
                                 </div>
                             </div>
                             <p></p>

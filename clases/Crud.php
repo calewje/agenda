@@ -17,18 +17,31 @@
                             '". $datos["descripcion"]."')";
                     // retornara booleano
             $exec = mysqli_query($conn, $sql);
-            return $exec;
+            $id_contacto = mysqli_insert_id($conn);
+
+            return $id_contacto;
         }
 
         public function show_all(){
             $conn = parent::conectar();
-            $sql = "SELECT * FROM t_contactos";
+            $sql = "SELECT C.* , F.nombre as foto 
+                    FROM t_contactos AS C 
+                    INNER JOIN t_fotos AS F
+                    ON C.id = F.id_contacto
+                    ";
+            $exec = mysqli_query($conn, $sql);
+            $datos = array();
+            while($row = mysqli_fetch_assoc($exec)){
+                $datos[] = $row;
+            }
+            return $datos;
+            /* $sql = "SELECT * FROM t_contactos";
             $exec = mysqli_query($conn, $sql);
             $datos = array();
             while($row=mysqli_fetch_assoc($exec)){
                 $datos[]=$row;
             }
-            return $datos;
+            return $datos; */
         }
 
         public function destroy($id){
