@@ -36,7 +36,7 @@
                                             materno, 
                                             nombre,
                                             telefono,
-                                            email,
+                                             correo,
                                             descripcion) 
                     VALUES ('". $datos["paterno"] ."' , 
                             '". $datos["materno"] . "' ,
@@ -91,7 +91,7 @@
                                             materno = '$materno', 
                                             nombre = '$nombre', 
                                             telefono = '$telefono', 
-                                            email = '$correo', 
+                                            correo = '$correo', 
                                             descripcion = '$descripcion' 
                     WHERE id = '$id'";
             $exec = mysqli_query($conn, $sql);
