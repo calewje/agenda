@@ -1,5 +1,5 @@
 <?php
-    Include "header.php";
+    include "header.php";
 ?>
 
 <body style="background-color: darkslategray; color:mediumseagreen; font-family: monospace;font-size: 20px;">
