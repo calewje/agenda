@@ -4,9 +4,9 @@
         public function conectar(){
             /* Datos necesarios para conexion de bade de datos minimo 4 */
             $host ="localhost"; // servidor
-            $usuario = "root";  // nombre de usuario
-            $password = "";     // contraseña
-            $base = "agenda";   // nombre de BD
+            $usuario = "backend";  // nombre de usuario
+            $password = "backend2025";     // contraseña
+            $base = "karen_agenda";   // nombre de BD
 
             #conexion a la base de datos 
             $conexion = mysqli_connect($host, $usuario, $password, $base);
