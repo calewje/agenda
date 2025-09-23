@@ -16,16 +16,15 @@
     echo "</prev>"; */
 
     $datos = [
-        // Guardamos todo en un arreglo
-    // nombre de input        valor
-        "paterno"=> $_POST["paterno"],
-        "materno"=> $_POST["materno"],
-        "nombre"=> $_POST["nombre"],
-        "telefono"=> $_POST["telefono"],
-        "correo"=> $_POST["correo"],
-        "descripcion"=> $_POST["descripcion"],
+        "paterno" => $_POST["paterno"],
+        "materno" => $_POST["materno"],
+        "nombre" => $_POST["nombre"],
+        "telefono" => $_POST["telefono"],
+        "correo" => $_POST["correo"],
+        "descripcion" => $_POST["descripcion"]
     ];
 
+    // Buscar la foto actual usando el método de Crud
     $foto_actual = $crud->get_foto_contacto($id);
     $conn = $crud->conectar();
 
@@ -53,7 +52,6 @@
     } else {
         echo "Fallo al agregar";
     }
-
     /* if($crud->update($id,$datos)){
         header("location:../index.php");
     }else{
