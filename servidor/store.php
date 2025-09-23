@@ -9,9 +9,7 @@
     //      nombre 
     //var_dum --> imprime todo el arreglo
     // etiqueta "<pre></prev" ---> imprime mas bonito los arreglos
-    echo "<pre>";
-    var_dump($_POST);
-    echo "</prev>";
+    
 
     $datos = [
         // Guardamos todo en un arreglo
