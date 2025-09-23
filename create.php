@@ -1,5 +1,5 @@
 <?php
-    require_once("header.php")
+    Include "header.php";
 ?>
 
 <body style="background-color: darkslategray; color:mediumseagreen; font-family: monospace;font-size: 20px;">
