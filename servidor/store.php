@@ -33,9 +33,8 @@
         "origen" => $_FILES["foto"]["tmp_name"],
         "destino" => "../public/upload/" . $nombre_foto,
     ];
-    $id_contacto = $crud->store(datos: $datos);
-
-
+    $id_contacto = $crud->store($datos);
+    
     if ($id_contacto > 0) {
 
         if($crud->store_path($id_contacto, 
