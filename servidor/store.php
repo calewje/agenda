@@ -24,12 +24,17 @@
         "descripcion"=> $_POST["descripcion"]
     ];
 
-    $datos_file = [
+    /* $datos_file = [
         "nombre" => $_FILES["foto"]["name"],
         "origen"=> $_FILES["foto"]["tmp_name"],
         "destino"=> "../public/upload/" . $_FILES["foto"]["name"],
+    ]; */
+    $nombre_foto = $crud->generar_nombre_foto($_FILES["foto"]["name"]);
+    $datos_file = [
+        "nombre" => $nombre_foto,
+        "origen" => $_FILES["foto"]["tmp_name"],
+        "destino" => "../public/upload/" . $nombre_foto,
     ];
-
     $id_contacto = $crud->store(datos: $datos);
 
 

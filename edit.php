@@ -18,7 +18,7 @@
         <div class="row justify-content-center ">
             <div class="col-5 mt-3 text-center">
                 
-                <form action="servidor/update.php" method="post">
+                <form action="servidor/update.php" method="post" enctype="multipart/form-data">
                     <div class="card justify-content-center"
                         style="width: 33rem; background-color: rgba(82, 224, 182, 0.5);">
                         
@@ -46,17 +46,10 @@
                             <input type="text" name="descripcion" id="descripcion" class="form-control" value="<?php echo $contactos['descripcion']; ?>">
 
                             <label for="" class="form-label"> Agenda una foto</label>
-                            <div class="card justify-content-center"
-                                style="width: 25rem; background-color: rgba(255, 255, 255, 0.5);">
-                                <!-- <img src="..." class="card-img-top" alt="..." height="95" width="125px"> -->
-                                <div class="card-body row justify-content-center">
-
-
-                                    <input type="file" name="foto" id="foto" >
-                                </div>
-                            </div>
+                            <input type="file" name="foto" id="foto" class="form-control" >
                             <p></p>
                             <button type="submit" class="btn btn-warning ">Actualizar</button>
+                            <a href="index.php" class="btn btn-secondary mt-3">Cancelar</a>
                             
                         </div>
                     </div>

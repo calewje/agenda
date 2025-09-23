@@ -1,3 +1,5 @@
+CREATE DATABASE agenda;
+use agenda;
 CREATE Table t_contactos(
     id INT auto_increment PRIMARY KEY,
     paterno VARCHAR(20) NOT NULL,

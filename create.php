@@ -25,7 +25,7 @@
                             <label for="materno" class="form-label">Apellido materno</label>
                             <input type="text" name="materno" id="materno" class="form-control">
 
-                            <label for="nombre" class="form-label">Apellido nombre</label>
+                            <label for="nombre" class="form-label"> nombre</label>
                             <input type="text" name="nombre" id="nombre" class="form-control">
                             
                             <label for="telefono" class="form-label">Telefono</label>
@@ -40,15 +40,15 @@
                             <label for="" class="form-label"> Agenda una foto</label>
                             <div class="card justify-content-center"
                                 style="width: 25rem; background-color: rgba(255, 255, 255, 0.5);">
-                                <img src="..." class="card-img-top" alt="..." height="95" width="125px">
+                                <!-- //<img src="..." class="card-img-top" alt="..." height="95" width="125px"> -->
                                 <div class="card-body row justify-content-center">
 
 
-                                    <input type="file" name="foto" id="foto" height="95" width="125px">
+                                    <input type="file" name="foto" id="foto" height="95" width="125px" class="form-control" required>
                                 </div>
                             </div>
                             <p></p>
-                            <button type="submit" class="btn btn-warning ">Enviar</button>
+                            <button type="submit" class="btn btn-warning  m-3">Enviar</button>
                         </div>
                     </div>
 
@@ -58,6 +58,7 @@
                     <!-- <button type="submit" class="btn btn-primary">Submit</button> -->
 
                 </form>
+                <p></p>
             </div>
         </div>
     </div>
