@@ -1,6 +1,6 @@
 <?php
-    require_once "header.php";
-    require_once "clases/Crud.php";
+    include "header.php";
+    include "clases/Crud.php";
     $crud = new Crud();
     $contactos = $crud->show($_GET["id"]);
     
